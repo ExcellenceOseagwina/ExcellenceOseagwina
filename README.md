@@ -242,8 +242,8 @@ My work and learning interests bring together **offensive security, application 
 ## 🎧 Spotify
 
 <p align="center">
-  <a href="https://open.spotify.com/user/31clptrde4jrsnph6p523x7c7wk4">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31clptrde4jrsnph6p523x7c7wk4&cover_image=true&theme=default&show_offline=true&background_color=0D1117&interchange=true&bar_color=00FF41&bar_color_cover=true" alt="My Spotify listening activity — open my Spotify profile" />
+  <a href="https://open.spotify.com/user/31clptrde4jrsnph6p523x7c7wk4?si=627ec4fad49b4ef8">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31clptrde4jrsnph6p523x7c7wk4&cover_image=true&theme=compact&show_offline=true&background_color=0D1117&bar_color=00FF41" alt="My Spotify listening activity — open my Spotify profile" />
   </a>
 </p>
 
