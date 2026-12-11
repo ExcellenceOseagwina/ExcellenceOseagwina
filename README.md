@@ -38,12 +38,29 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
       <h3><a href="https://github.com/ExcellenceOseagwina/wellspring-inventory">Wellspring Inventory System</a></h3>
       <p>A web-based inventory management platform for tracking departmental equipment, monitoring equipment condition, managing user access, and handling media uploads.</p>
       <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Node.js, Express, Supabase Auth, PostgreSQL, Supabase Storage, and Multer.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      </p>
       <p><strong>Links:</strong> <a href="https://wellspring-inventory.vercel.app/">Live application</a> · <a href="https://github.com/ExcellenceOseagwina/wellspring-inventory">Source code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ExcellenceOseagwina/WellBot">WellBot</a></h3>
       <p>A student-support chatbot for Wellspring University, featuring student registration, email verification, knowledge-base question matching, and conversation history.</p>
       <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Node.js, Express, JWT authentication, SMTP email delivery, and Supabase-ready persistence.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+      </p>
       <p><strong>Links:</strong> <a href="https://wellbot-seven.vercel.app">Live application</a> · <a href="https://github.com/ExcellenceOseagwina/WellBot">Source code</a></p>
     </td>
   </tr>
@@ -52,12 +69,27 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
       <h3><a href="https://github.com/ExcellenceOseagwina/smart-farm">SmartFarm</a> <sub>(Fork)</sub></h3>
       <p>A fuzzy-logic-based farm monitoring and decision-support system. Users can record soil moisture, temperature, and humidity readings, receive assessments and recommendations, and review monitoring history.</p>
       <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Node.js, Express 5, Supabase Auth, PostgreSQL, and fuzzy logic.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+      </p>
       <p><strong>Links:</strong> <a href="https://smart-farm-six-rho.vercel.app">Live application</a> · <a href="https://github.com/ExcellenceOseagwina/smart-farm">Source code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ExcellenceOseagwina/CSC-423">CSC-423</a> <sub>(Coursework)</sub></h3>
       <p>Machine-learning coursework covering house-price prediction, fraud detection with Gaussian Mixture Models, K-Means clustering, customer segmentation, PCA, digit analysis, and model evaluation.</p>
       <p><strong>Technologies:</strong> Python, Jupyter, NumPy, pandas, Matplotlib, and scikit-learn.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+        <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+      </p>
       <p><strong>Links:</strong> <a href="https://csc-423.vercel.app">Coursework site</a> · <a href="https://github.com/ExcellenceOseagwina/CSC-423">Source code and notebooks</a></p>
     </td>
   </tr>
@@ -66,12 +98,22 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
       <h3><a href="https://github.com/ExcellenceOseagwina/my_Portfolio">My Portfolio</a></h3>
       <p>A personal portfolio website presenting professional information, skills, and selected projects through a responsive web interface.</p>
       <p><strong>Technologies:</strong> HTML, CSS, and JavaScript.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
       <p><strong>Links:</strong> <a href="https://excellence.oseagwinaexcellence.workers.dev/">Website</a> · <a href="https://github.com/ExcellenceOseagwina/my_Portfolio">Source code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ExcellenceOseagwina/Naga-Portfolio">Nagasaki Designs</a></h3>
       <p>A portfolio website for a Nigerian graphic and product designer, showcasing creative work and services including logo design, brand identity, UI/UX, promotional flyers, product mockups, and illustration.</p>
       <p><strong>Technologies:</strong> HTML5, CSS3, JavaScript, Font Awesome, and Devicon.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
       <p><strong>Links:</strong> <a href="https://naga-portfolio-nine.vercel.app/">Website</a> · <a href="https://github.com/ExcellenceOseagwina/Naga-Portfolio">Source code</a></p>
     </td>
   </tr>
@@ -80,12 +122,19 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
       <h3><a href="https://github.com/ExcellenceOseagwina/python-practice-for-beignners">Python Practice for Beginners</a></h3>
       <p>A hands-on Python learning repository containing beginner-friendly exercises and console projects covering variables, data types, input, operators, conditionals, loops, and introductory functions.</p>
       <p><strong>Technologies:</strong> Python 3 and the Python standard library.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      </p>
       <p><strong>Links:</strong> <a href="https://github.com/ExcellenceOseagwina/python-practice-for-beignners">Source code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ExcellenceOseagwina/xl-project">XL Project</a></h3>
       <p>A Python/openpyxl workbook-processing project that reads transaction data, explores a 10% price adjustment, and generates a bar chart.</p>
       <p><strong>Technologies:</strong> Python and openpyxl.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+      </p>
       <p><strong>Links:</strong> <a href="https://github.com/ExcellenceOseagwina/xl-project">Source code</a></p>
     </td>
   </tr>
