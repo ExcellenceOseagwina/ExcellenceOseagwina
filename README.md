@@ -239,16 +239,36 @@ My work and learning interests bring together **offensive security, application 
 
 ---
 
+## 🎧 Spotify
+
+<p align="center">
+  <a href="https://open.spotify.com/user/31clptrde4jrsnph6p523x7c7wk4">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31clptrde4jrsnph6p523x7c7wk4&cover_image=true&theme=default&show_offline=true&background_color=0D1117&interchange=true&bar_color=00FF41&bar_color_cover=true" alt="My Spotify listening activity — open my Spotify profile" />
+  </a>
+</p>
+
 ## 🤝 Connect With Me
 
-<div align="center">
+<div align="right">
 
-<a href="https://github.com/ExcellenceOseagwina"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/excellence-oseagwina/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:oseagwinaexcellence@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://x.com/excellence_ose"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://dev.to/excellenceoseagwina"><img src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV" /></a>
-<a href="https://daily.dev/excellenceoseagwina"><img src="https://img.shields.io/badge/daily.dev-CE3DF3?style=for-the-badge&logo=dailydotdev&logoColor=white" alt="daily.dev" /></a>
+<a href="mailto:oseagwinaexcellence@gmail.com" style="display: inline;">
+  <img align="right" height="30px" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" />
+</a>
+<a href="https://www.linkedin.com/in/excellence-oseagwina/" style="display: inline;">
+  <img align="right" height="30px" src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" />
+</a>
+<a href="https://github.com/ExcellenceOseagwina" style="display: inline;">
+  <img align="right" height="30px" src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" />
+</a>
+<a href="https://x.com/excellence_ose" style="display: inline;">
+  <img align="right" height="30px" src="https://cdn.simpleicons.org/x/FFFFFF" alt="X" />
+</a>
+<a href="https://dev.to/excellenceoseagwina" style="display: inline;">
+  <img align="right" height="30px" src="https://cdn.simpleicons.org/devdotto/FFFFFF" alt="DEV Community" />
+</a>
+<a href="https://daily.dev/excellenceoseagwina" style="display: inline;">
+  <img align="right" height="30px" src="https://cdn.simpleicons.org/dailydotdev/CE3DF3" alt="daily.dev" />
+</a>
 
 </div>
 
