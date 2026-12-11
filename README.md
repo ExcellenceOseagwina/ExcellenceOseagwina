@@ -245,7 +245,7 @@ My work and learning interests bring together **offensive security, application 
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31clptrde4jrsnph6p523x7c7wk4&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31clptrde4jrsnph6p523x7c7wk4&cover_image=true&theme=default&show_offline=true&background_color=000000&interchange=true&profanity=false&hide_remaster=false&bar_color=458a42">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31clptrde4jrsnph6p523x7c7wk4&cover_image=true&theme=default&show_offline=false&background_color=000000&interchange=true&profanity=false&hide_remaster=false&bar_color=458a42">
   </a>
 
 </p>
