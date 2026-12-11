@@ -60,6 +60,8 @@ My work and learning interests bring together **offensive security, application 
 
 [![Skills](https://gitshine.com/skills?i=html5,css3,js,node,express,json,postgres,py,git,github,linux,bash)](https://gitshine.com/widgets)
 
+[![Skills](https://gitshine.com/skills?i=jupyter,supabase,vercel,cloudflare)](https://gitshine.com/widgets)
+
 </div>
 
 ## 🚀 Featured Projects
