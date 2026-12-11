@@ -551,6 +551,29 @@ def render(base, a, sample):
     return "\n".join(s)
 
 
+
+def render_language_card(a, title, rows):
+    """Render one standalone dark terminal-style donut chart for a language metric."""
+    width, height = 720, 270
+    cx, cy = 190, 150
+    body = donut(a, rows, cx, cy, r=76, w=24, delay=0.15)
+    body += legend(a, rows, 340, 105)
+    title_safe = escape(title)
+    return f\'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{title_safe}">
+<defs>
+  <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="{GREEN}" stroke-opacity=".04"/></pattern>
+</defs>
+<rect width="{width}" height="{height}" rx="8" fill="{BG}"/>
+<rect width="{width}" height="{height}" rx="8" fill="url(#grid)"/>
+<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="7" fill="none" stroke="{GREEN}" stroke-opacity=".28"/>
+<path d="M18 38V18H38 M{width - 38} 18H{width - 18}V38 M{width - 18} {height - 38}V{height - 18}H{width - 38} M38 {height - 18}H18V{height - 38}" fill="none" stroke="{CYAN}" stroke-opacity=".55" stroke-width="2"/>
+<text x="28" y="43" font-family="{MONO}" font-size="15" font-weight="700" fill="{GREEN}">// {title_safe}</text>
+<line x1="28" y1="57" x2="{width - 28}" y2="57" stroke="{GREEN}" stroke-opacity=".18" stroke-dasharray="3 5"/>
+{body}
+<text x="28" y="{height - 18}" font-family="{MONO}" font-size="10" fill="{MUTED}">GITHUB LANGUAGE DISTRIBUTION · {escape(USER)}</text>
+</svg>\'''
+
 def main(argv=None):
     """Generate the statistics SVG. Returns zero on success."""
     global SAMPLE
@@ -565,6 +588,21 @@ def main(argv=None):
         with open(temp_path, "w", encoding="utf-8") as output:
             output.write(svg)
         os.replace(temp_path, output_path)
+
+        # Standalone language cards use the same donut-chart visual system.
+        language_cards = [
+            ("languages-by-repository.svg", "LANGUAGES BY REPOSITORY", analysis["by_repo"]),
+            ("languages-by-commit.svg", "LANGUAGES BY COMMIT", analysis["by_commit"]),
+        ]
+        for filename, title, rows in language_cards:
+            card_path = os.path.abspath(filename)
+            card_temp = card_path + ".tmp"
+            card_svg = render_language_card(analysis, title, rows)
+            with open(card_temp, "w", encoding="utf-8") as output:
+                output.write(card_svg)
+            os.replace(card_temp, card_path)
+            print(f"wrote {filename} ({len(card_svg):,} bytes)")
+
         print(f"wrote {OUT} ({len(svg):,} bytes)")
         return 0
     except (RuntimeError, OSError, ValueError, KeyError, TypeError) as exc:
