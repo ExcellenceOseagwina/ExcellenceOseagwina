@@ -559,7 +559,7 @@ def render_language_card(a, title, rows):
     body = donut(a, rows, cx, cy, r=76, w=24, delay=0.15)
     body += legend(a, rows, 340, 105)
     title_safe = escape(title)
-    return f\'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{title_safe}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{title_safe}">
 <defs>
   <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="{GREEN}" stroke-opacity=".04"/></pattern>
