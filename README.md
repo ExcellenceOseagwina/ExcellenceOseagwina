@@ -30,6 +30,12 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
 
 ![Technical skills and tools](./skills/skills.svg)
 
+<div align="center">
+
+[![Skills](https://gitshine.com/skills?i=html5,css3,js,node,express,json,postgres,py,git,github,linux,bash)](https://gitshine.com/widgets)
+
+</div>
+
 ## 🚀 Featured Projects
 
 <table>
@@ -162,7 +168,7 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
 
 ### 📈 GitHub Statistics
 
-<img height="180" src="https://gitshine.com/api?username=ExcellenceOseagwina&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&bg_color=0D1117&rank_icon=github&show=reviews,discussions_answered" alt="GitHub statistics summary" />
+[![ExcellenceOseagwina's GitHub stats](https://gitshine.com/card/ExcellenceOseagwina?theme=transparent)](https://gitshine.com/stats/ExcellenceOseagwina)
 
 ### 💻 Languages by Repository
 
