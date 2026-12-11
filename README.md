@@ -166,11 +166,10 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
 
 ### 💻 Languages by Repository
 
-<img src="./languages-by-repository.svg" alt="Languages by repository — donut chart" />
+
 
 ### 📝 Languages by Commit
 
-<img src="./languages-by-commit.svg" alt="Languages by commit — donut chart" />
 
 ### 📦 Languages by Code Size
 
