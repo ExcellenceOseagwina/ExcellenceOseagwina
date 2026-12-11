@@ -136,6 +136,107 @@ I enjoy understanding how software works, identifying weaknesses, and improving 
 
 ![GitHub statistics dashboard](./stats.svg)
 
+
+<!-- ================= GITHUB STATISTICS ================= -->
+
+<h2 align="center">📊 GitHub Analytics</h2>
+
+
+
+<!-- GitHub Streak -->
+<h3 align="center">🔥 Contribution Streak</h3>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=ExcellenceOseagwina&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=8B949E"
+    alt="GitHub Streak"
+  />
+</p>
+
+<!-- General Statistics -->
+<h3 align="center">📈 Statistics Summary</h3>
+
+<p align="center">
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=ExcellenceOseagwina&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&bg_color=0D1117&rank_icon=github&show=reviews,discussions_answered"
+    alt="GitHub Statistics"
+  />
+</p>
+
+<!-- Languages by Repository -->
+<h3 align="center">💻 Languages by Repository</h3>
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ExcellenceOseagwina&theme=github_dark"
+    alt="Languages by Repository"
+  />
+</p>
+
+<!-- Languages by Commit -->
+<h3 align="center">📝 Languages by Commit</h3>
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ExcellenceOseagwina&theme=github_dark"
+    alt="Languages by Commit"
+  />
+</p>
+
+<!-- Languages by Code Size -->
+<h3 align="center">📦 Languages by Code Size</h3>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ExcellenceOseagwina&layout=donut&langs_count=10&theme=github_dark&hide_border=true&title_color=00FF41&text_color=C9D1D9&bg_color=0D1117"
+    alt="Languages by Code Size"
+  />
+</p>
+
+<!-- Profile Summary -->
+<h3 align="center">📊 Profile Overview</h3>
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ExcellenceOseagwina&theme=github_dark"
+    alt="GitHub Profile Details"
+  />
+</p>
+
+<!-- Productive Time -->
+<h3 align="center">⏰ Coding Activity</h3>
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ExcellenceOseagwina&theme=github_dark&utcOffset=1"
+    alt="Productive Time"
+  />
+</p>
+
+<!-- Contribution Activity Graph -->
+<h3 align="center">📉 Contribution Activity</h3>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=ExcellenceOseagwina&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true"
+    alt="GitHub Activity Graph"
+  />
+</p>
+
+<!-- GitHub Trophies -->
+<h3 align="center">🏆 GitHub Achievements</h3>
+
+<p align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=ExcellenceOseagwina&theme=matrix&no-frame=true&no-bg=true&margin-w=4&row=1&column=7"
+    alt="GitHub Trophies"
+  />
+</p>
+
+<!-- ================= END GITHUB STATISTICS ================= -->
+
+
 </div>
 
 ### 📈 Coding Activity
