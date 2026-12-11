@@ -158,10 +158,6 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
 
 <div align="center">
 
-### Terminal: cat ~/stats.log
-
-![GitHub statistics dashboard](./stats.svg)
-
 ### 🔥 Contribution Streak
 
 <img src="https://streak-stats.demolab.com?user=ExcellenceOseagwina&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=8B949E" alt="GitHub contribution streak" />
