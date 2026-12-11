@@ -572,7 +572,7 @@ def render_language_card(a, title, rows):
 <line x1="28" y1="57" x2="{width - 28}" y2="57" stroke="{GREEN}" stroke-opacity=".18" stroke-dasharray="3 5"/>
 {body}
 <text x="28" y="{height - 18}" font-family="{MONO}" font-size="10" fill="{MUTED}">GITHUB LANGUAGE DISTRIBUTION · {escape(USER)}</text>
-</svg>\'''
+</svg>'''
 
 def main(argv=None):
     """Generate the statistics SVG. Returns zero on success."""
