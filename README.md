@@ -242,19 +242,19 @@ My work and learning interests bring together **offensive security, application 
 ## 🎧 Spotify
 
 <p align="center">
-  <a href="https://open.spotify.com/user/31clptrde4jrsnph6p523x7c7wk4?si=627ec4fad49b4ef8">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31clptrde4jrsnph6p523x7c7wk4&cover_image=true&theme=compact&show_offline=true&background_color=0D1117&bar_color=00FF41" alt="My Spotify listening activity — open my Spotify profile" />
+  <a href="https://open.spotify.com/user/31clptrde4jrsnph6p523x7c7wk4">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31clptrde4jrsnph6p523x7c7wk4&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true&bar_color_cover=true" alt="My Spotify listening activity — open my Spotify profile" />
   </a>
 </p>
 
 ## 🤝 Connect With Me
 
-<p align="right">
+<p align="center">
   <a style="display: inline-block; margin-left: 10px;" href="mailto:oseagwinaexcellence@gmail.com">
     <img height="30px" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" />
   </a>
   <a style="display: inline-block; margin-left: 10px;" href="https://www.linkedin.com/in/excellence-oseagwina/">
-    <img height="30px" src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" />
+    <img height="30px" src="https://raw.githubusercontent.com/daniCh8/daniCh8/master/assets/linkedin.svg" alt="LinkedIn" />
   </a>
   <a style="display: inline-block; margin-left: 10px;" href="https://github.com/ExcellenceOseagwina">
     <img height="30px" src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" />
