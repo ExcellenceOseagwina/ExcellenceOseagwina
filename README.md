@@ -229,7 +229,7 @@ My work and learning interests bring together **offensive security, application 
 
 <div align="center">
 
-[![WakaTime Stats](https://github-stats-extended.vercel.app/api/wakatime?username=5dd4e18b-a77f-4112-a963-bdce99158e32&layout=compact&langs_count=6&theme=dark_github)](https://wakatime.com/@5dd4e18b-a77f-4112-a963-bdce99158e32)
+<a href="https://wakatime.com/@5dd4e18b-a77f-4112-a963-bdce99158e32"> <img src="https://github-stats-extended.vercel.app/api/wakatime?username=5dd4e18b-a77f-4112-a963-bdce99158e32&layout=compact&langs_count=8&theme=dark_github" alt="WakaTime coding activity" /> </a>
 
 </div>
 
