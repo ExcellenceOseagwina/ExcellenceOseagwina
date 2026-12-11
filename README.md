@@ -113,7 +113,7 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
 
 ### 📈 GitHub Statistics
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ExcellenceOseagwina&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&bg_color=0D1117&rank_icon=github&show=reviews,discussions_answered" alt="GitHub statistics summary" />
+<img height="180" src="https://gitshine.com/api?username=ExcellenceOseagwina&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&bg_color=0D1117&rank_icon=github&show=reviews,discussions_answered" alt="GitHub statistics summary" />
 
 ### 💻 Languages by Repository
 
@@ -125,7 +125,7 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
 
 ### 📦 Languages by Code Size
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ExcellenceOseagwina&layout=donut&langs_count=10&theme=github_dark&hide_border=true&title_color=00FF41&text_color=C9D1D9&bg_color=0D1117" alt="Languages by code size" />
+<img src="https://gitshine.com/api/top-langs/?username=ExcellenceOseagwina&layout=donut&langs_count=10&theme=github_dark&hide_border=true&title_color=00FF41&text_color=C9D1D9&bg_color=0D1117" alt="Languages by code size" />
 
 ### 🗂️ Profile Overview
 
@@ -137,11 +137,11 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
 
 ### 📉 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ExcellenceOseagwina&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img src="https://gitshine.com/graph?username=ExcellenceOseagwina&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 ### 🏆 GitHub Achievements
 
-<img src="https://github-profile-trophy.vercel.app/?username=ExcellenceOseagwina&theme=matrix&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub trophies" />
+<img src="https://gitshine.com/trophy?username=ExcellenceOseagwina&theme=matrix&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub trophies" />
 
 </div>
 
