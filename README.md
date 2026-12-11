@@ -249,28 +249,26 @@ My work and learning interests bring together **offensive security, application 
 
 ## 🤝 Connect With Me
 
-<div align="right">
-
-<a href="mailto:oseagwinaexcellence@gmail.com" style="display: inline;">
-  <img align="right" height="30px" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" />
-</a>
-<a href="https://www.linkedin.com/in/excellence-oseagwina/" style="display: inline;">
-  <img align="right" height="30px" src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" />
-</a>
-<a href="https://github.com/ExcellenceOseagwina" style="display: inline;">
-  <img align="right" height="30px" src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" />
-</a>
-<a href="https://x.com/excellence_ose" style="display: inline;">
-  <img align="right" height="30px" src="https://cdn.simpleicons.org/x/FFFFFF" alt="X" />
-</a>
-<a href="https://dev.to/excellenceoseagwina" style="display: inline;">
-  <img align="right" height="30px" src="https://cdn.simpleicons.org/devdotto/FFFFFF" alt="DEV Community" />
-</a>
-<a href="https://daily.dev/excellenceoseagwina" style="display: inline;">
-  <img align="right" height="30px" src="https://cdn.simpleicons.org/dailydotdev/CE3DF3" alt="daily.dev" />
-</a>
-
-</div>
+<p align="right">
+  <a style="display: inline-block; margin-left: 10px;" href="mailto:oseagwinaexcellence@gmail.com">
+    <img height="30px" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" />
+  </a>
+  <a style="display: inline-block; margin-left: 10px;" href="https://www.linkedin.com/in/excellence-oseagwina/">
+    <img height="30px" src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" />
+  </a>
+  <a style="display: inline-block; margin-left: 10px;" href="https://github.com/ExcellenceOseagwina">
+    <img height="30px" src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" />
+  </a>
+  <a style="display: inline-block; margin-left: 10px;" href="https://x.com/excellence_ose">
+    <img height="30px" src="https://cdn.simpleicons.org/x/FFFFFF" alt="X" />
+  </a>
+  <a style="display: inline-block; margin-left: 10px;" href="https://dev.to/excellenceoseagwina">
+    <img height="30px" src="https://cdn.simpleicons.org/devdotto/FFFFFF" alt="DEV Community" />
+  </a>
+  <a style="display: inline-block; margin-left: 10px;" href="https://daily.dev/excellenceoseagwina">
+    <img height="30px" src="https://cdn.simpleicons.org/dailydotdev/CE3DF3" alt="daily.dev" />
+  </a>
+</p>
 
 ## 🎮 Beyond Technology
 
