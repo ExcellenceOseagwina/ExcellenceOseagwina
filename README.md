@@ -166,9 +166,11 @@ I enjoy understanding how systems work, identifying weaknesses, and developing p
 
 ### 💻 Languages by Repository
 
-
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ExcellenceOseagwina&theme=github_dark" alt="Languages by repository" />
 
 ### 📝 Languages by Commit
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ExcellenceOseagwina&theme=github_dark" alt="Languages by commit" />
 
 
 ### 📦 Languages by Code Size
