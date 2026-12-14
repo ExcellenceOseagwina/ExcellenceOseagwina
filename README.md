@@ -190,11 +190,11 @@ My work and learning interests bring together **offensive security, application 
 
 ### 🔥 Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=ExcellenceOseagwina&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=8B949E" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=ExcellenceOseagwina&hide_border=true&background=080808&ring=ff4b00&fire=ff4b00&currStreakLabel=00c8ff&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=888888" alt="GitHub contribution streak" />
 
 ### 📈 GitHub Statistics
 
-[![ExcellenceOseagwina's GitHub stats](https://gitshine.com/card/ExcellenceOseagwina?theme=transparent)](https://gitshine.com/stats/ExcellenceOseagwina)
+[![ExcellenceOseagwina's GitHub stats](https://github-readme-stats.vercel.app/api?username=ExcellenceOseagwina&show_icons=true&hide_border=true&bg_color=080808&title_color=ff4b00&icon_color=00c8ff&text_color=ffffff)](https://gitshine.com/stats/ExcellenceOseagwina)
 
 ### 💻 Languages by Repository
 
@@ -207,7 +207,7 @@ My work and learning interests bring together **offensive security, application 
 
 ### 📦 Languages by Code Size
 
-<img src="https://gitshine.com/api/top-langs/?username=ExcellenceOseagwina&layout=donut&langs_count=10&theme=github_dark&hide_border=true&title_color=00FF41&text_color=C9D1D9&bg_color=0D1117" alt="Languages by code size" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ExcellenceOseagwina&layout=donut&langs_count=10&hide_border=true&bg_color=080808&title_color=ff4b00&text_color=ffffff" alt="Languages by code size" />
 
 ### 🗂️ Profile Overview
 
