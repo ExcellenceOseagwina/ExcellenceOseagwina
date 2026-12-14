@@ -64,12 +64,30 @@ My interests sit at the intersection of **offensive security, application securi
       <h3><a href="https://github.com/ExcellenceOseagwina/wellspring-inventory">Wellspring Inventory System</a></h3>
       <p>A web-based inventory management platform for tracking departmental equipment, monitoring equipment condition, managing user access, and handling media uploads.</p>
       <p><strong>Stack:</strong> HTML, CSS, JavaScript, Node.js, Express, Supabase Auth, PostgreSQL, Supabase Storage, and Multer.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      </p>
       <p><a href="https://wellspring-inventory.vercel.app/">Live Application</a> · <a href="https://github.com/ExcellenceOseagwina/wellspring-inventory">Source Code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ExcellenceOseagwina/WellBot">WellBot</a></h3>
       <p>A student-support chatbot for Wellspring University, with student registration, email verification, knowledge-base question matching, and conversation history.</p>
       <p><strong>Stack:</strong> HTML, CSS, JavaScript, Node.js, Express, JWT, SMTP email delivery, and Supabase.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+      </p>
       <p><a href="https://wellbot-seven.vercel.app/">Live Application</a> · <a href="https://github.com/ExcellenceOseagwina/WellBot">Source Code</a></p>
     </td>
   </tr>
@@ -78,12 +96,29 @@ My interests sit at the intersection of **offensive security, application securi
       <h3><a href="https://github.com/ExcellenceOseagwina/smart-farm">SmartFarm</a> <sub>Fork</sub></h3>
       <p>A fuzzy-logic-based farm monitoring and decision-support system. It records environmental readings, provides assessments and recommendations, and supports monitoring history.</p>
       <p><strong>Stack:</strong> HTML, CSS, JavaScript, Node.js, Express, Supabase Auth, PostgreSQL, and fuzzy logic.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      </p>
       <p><a href="https://smart-farm-six-rho.vercel.app/">Live Application</a> · <a href="https://github.com/ExcellenceOseagwina/smart-farm">Source Code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ExcellenceOseagwina/CSC-423">CSC-423</a> <sub>Coursework</sub></h3>
       <p>Machine-learning coursework covering house-price prediction, fraud detection, K-Means clustering, customer segmentation, PCA, digit analysis, and model evaluation.</p>
       <p><strong>Stack:</strong> Python, Jupyter, NumPy, pandas, Matplotlib, and scikit-learn.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+        <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+        <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white" alt="Matplotlib" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit  learn" />
+      </p>
       <p><a href="https://csc-423.vercel.app/">Coursework Site</a> · <a href="https://github.com/ExcellenceOseagwina/CSC-423">Source Code & Notebooks</a></p>
     </td>
   </tr>
@@ -92,12 +127,22 @@ My interests sit at the intersection of **offensive security, application securi
       <h3><a href="https://github.com/ExcellenceOseagwina/my_Portfolio">Personal Portfolio</a></h3>
       <p>A responsive portfolio website presenting professional information, technical skills, and selected software projects.</p>
       <p><strong>Stack:</strong> HTML, CSS, and JavaScript.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
       <p><a href="https://excellence.oseagwinaexcellence.workers.dev/">Live Website</a> · <a href="https://github.com/ExcellenceOseagwina/my_Portfolio">Source Code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ExcellenceOseagwina/Naga-Portfolio">Nagasaki Designs</a></h3>
       <p>A portfolio website for a Nigerian graphic and product designer, showcasing branding, UI/UX, promotional design, product mockups, and illustration.</p>
       <p><strong>Stack:</strong> HTML5, CSS3, JavaScript, Font Awesome, and Devicon.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
       <p><a href="https://naga-portfolio-nine.vercel.app/">Live Website</a> · <a href="https://github.com/ExcellenceOseagwina/Naga-Portfolio">Source Code</a></p>
     </td>
   </tr>
@@ -106,12 +151,19 @@ My interests sit at the intersection of **offensive security, application securi
       <h3><a href="https://github.com/ExcellenceOseagwina/python-practice-for-beignners">Python Practice for Beginners</a></h3>
       <p>A hands-on Python learning repository with beginner-friendly exercises and console projects covering variables, data types, operators, conditionals, loops, and functions.</p>
       <p><strong>Stack:</strong> Python 3 and the Python standard library.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      </p>
       <p><a href="https://github.com/ExcellenceOseagwina/python-practice-for-beignners">Source Code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ExcellenceOseagwina/xl-project">XL Project</a></h3>
       <p>A Python and openpyxl workbook-processing project that reads transaction data, applies a configurable price adjustment, and generates a bar chart.</p>
       <p><strong>Stack:</strong> Python and openpyxl.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+      </p>
       <p><a href="https://github.com/ExcellenceOseagwina/xl-project">Source Code</a></p>
     </td>
   </tr>
@@ -151,19 +203,19 @@ My interests sit at the intersection of **offensive security, application securi
 
 ### 🗂️ Profile Summary
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ExcellenceOseagwina&theme=github_dark" alt="GitHub profile summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ExcellenceOseagwina&theme=github_dark&bg_color=080808&title_color=ff4b00&text_color=ffffff&icon_color=00c8ff&chart_color=ff4b00&border_color=080808" alt="GitHub profile summary" />
 
 ### ⏰ Productive Time
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ExcellenceOseagwina&theme=github_dark&utcOffset=1" alt="Productive coding time" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ExcellenceOseagwina&theme=github_dark&utcOffset=1&bg_color=080808&title_color=ff4b00&text_color=ffffff&icon_color=00c8ff&chart_color=ff4b00&border_color=080808" alt="Productive coding time" />
 
 ### 📉 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ExcellenceOseagwina&bg_color=080808&color=ffffff&line=ff4b00&point=00c8ff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img src="https://gitshine.com/graph?username=ExcellenceOseagwina&bg_color=080808&color=ffffff&line=ff4b00&point=00c8ff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 ### 🏆 GitHub Achievements
 
-<img src="https://github-profile-trophy.vercel.app/?username=ExcellenceOseagwina&theme=onestar&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub trophies" />
+<img src="https://gitshine.com/trophy?username=ExcellenceOseagwina&theme=onestar&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub trophies" />
 
 </div>
 
