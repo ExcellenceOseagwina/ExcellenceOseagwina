@@ -24,7 +24,7 @@ My work and learning interests bring together **offensive security, application 
 
 
 ## 🎯 Focus Areas
-
+<div align="center">
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -49,7 +49,7 @@ My work and learning interests bring together **offensive security, application 
     </td>
   </tr>
 </table>
-
+</div>
 
 
 ## 🧰 Technical Skills & Tools
