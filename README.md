@@ -198,11 +198,11 @@ My work and learning interests bring together **offensive security, application 
 
 ### 💻 Languages by Repository
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ExcellenceOseagwina&theme=github_dark" alt="Languages by repository" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ExcellenceOseagwina&theme=github_dark&bg_color=080808&title_color=ff4b00&text_color=ffffff&icon_color=00c8ff&chart_color=ff4b00&border_color=080808" alt="Languages by repository" />
 
 ### 📝 Languages by Commit
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ExcellenceOseagwina&theme=github_dark" alt="Languages by commit" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ExcellenceOseagwina&theme=github_dark&bg_color=080808&title_color=ff4b00&text_color=ffffff&icon_color=00c8ff&chart_color=ff4b00&border_color=080808" alt="Languages by commit" />
 
 
 ### 📦 Languages by Code Size
@@ -211,15 +211,15 @@ My work and learning interests bring together **offensive security, application 
 
 ### 🗂️ Profile Overview
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ExcellenceOseagwina&theme=github_dark" alt="GitHub profile details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ExcellenceOseagwina&theme=github_dark&bg_color=080808&title_color=ff4b00&text_color=ffffff&icon_color=00c8ff&chart_color=ff4b00&border_color=080808" alt="GitHub profile details" />
 
 ### ⏰ Productive Time
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ExcellenceOseagwina&theme=github_dark&utcOffset=1" alt="Productive coding time" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ExcellenceOseagwina&theme=github_dark&utcOffset=1&bg_color=080808&title_color=ff4b00&text_color=ffffff&icon_color=00c8ff&chart_color=ff4b00&border_color=080808" alt="Productive coding time" />
 
 ### 📉 Contribution Activity
 
-<img src="https://gitshine.com/graph?username=ExcellenceOseagwina&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img src="https://gitshine.com/graph?username=ExcellenceOseagwina&bg_color=080808&color=ffffff&line=ff4b00&point=00c8ff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 ### 🏆 GitHub Achievements
 
@@ -231,7 +231,7 @@ My work and learning interests bring together **offensive security, application 
 
 <div align="center">
 
-<a href="https://wakatime.com/@5dd4e18b-a77f-4112-a963-bdce99158e32"> <img src="https://github-stats-extended.vercel.app/api/wakatime?username=5dd4e18b-a77f-4112-a963-bdce99158e32&layout=compact&langs_count=8&theme=dark_github" alt="WakaTime coding activity" /> </a>
+<a href="https://wakatime.com/@5dd4e18b-a77f-4112-a963-bdce99158e32"> <img src="https://github-stats-extended.vercel.app/api/wakatime?username=5dd4e18b-a77f-4112-a963-bdce99158e32&layout=compact&langs_count=8&bg_color=080808&title_color=ff4b00&text_color=ffffff&icon_color=00c8ff&border_color=080808&hide_border=true" alt="WakaTime coding activity" /> </a>
 
 </div>
 
