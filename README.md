@@ -187,15 +187,15 @@ My interests sit at the intersection of **offensive security, application securi
 
 ### 📈 Statistics Overview
 
-<img src="https://github-readme-stats.vercel.app/api?username=ExcellenceOseagwina&show_icons=true&hide_border=true&bg_color=080808&title_color=ff4b00&text_color=ffffff&icon_color=00c8ff&include_all_commits=true" alt="GitHub statistics" />
+<img src="https://gitshine.com/api?username=ExcellenceOseagwina&show_icons=true&hide_border=true&bg_color=080808&title_color=ff4b00&text_color=ffffff&icon_color=00c8ff&include_all_commits=true" alt="GitHub statistics" />
 
 ### 💻 Languages by Repository
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ExcellenceOseagwina&theme=github_dark" alt="Languages by repository" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ExcellenceOseagwina&theme=github_dark&bg_color=080808&title_color=ff4b00&text_color=ffffff&icon_color=00c8ff&chart_color=ff4b00&border_color=080808" alt="Languages by repository" />
 
 ### 📝 Languages by Commit
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ExcellenceOseagwina&theme=github_dark" alt="Languages by commit" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ExcellenceOseagwina&theme=github_dark&bg_color=080808&title_color=ff4b00&text_color=ffffff&icon_color=00c8ff&chart_color=ff4b00&border_color=080808" alt="Languages by commit" />
 
 ### 📦 Languages by Code Size
 
