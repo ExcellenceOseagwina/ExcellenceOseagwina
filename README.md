@@ -194,7 +194,7 @@ My work and learning interests bring together **offensive security, application 
 
 ### 📈 GitHub Statistics
 
-[![ExcellenceOseagwina's GitHub stats](https://github-readme-stats.vercel.app/api?username=ExcellenceOseagwina&show_icons=true&hide_border=true&bg_color=080808&title_color=ff4b00&icon_color=00c8ff&text_color=ffffff)](https://gitshine.com/stats/ExcellenceOseagwina)
+[![ExcellenceOseagwina's GitHub stats](https://gitshine.com/card/ExcellenceOseagwina?theme=transparent)](https://gitshine.com/stats/ExcellenceOseagwina)
 
 ### 💻 Languages by Repository
 
@@ -207,7 +207,7 @@ My work and learning interests bring together **offensive security, application 
 
 ### 📦 Languages by Code Size
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ExcellenceOseagwina&layout=donut&langs_count=10&hide_border=true&bg_color=080808&title_color=ff4b00&text_color=ffffff" alt="Languages by code size" />
+<img src="https://gitshine.com/api/top-langs/?username=ExcellenceOseagwina&layout=donut&langs_count=10&theme=github_dark&hide_border=true&title_color=ff4b00&text_color=ffffff&bg_color=080808" alt="Languages by code size" />
 
 ### 🗂️ Profile Overview
 
